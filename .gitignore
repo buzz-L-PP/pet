@@ -1,0 +1,41 @@
+# dependencies
+node_modules/
+.npm-cache/
+
+# next.js
+.next/
+out/
+
+# production
+build/
+dist/
+
+# misc
+.DS_Store
+Thumbs.db
+*.pem
+*.tsbuildinfo
+preview.html
+/assets/
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+dev-server*.log
+
+# local env files
+.env
+.env*.local
+
+# deployment
+.vercel/
+
+# tests
+coverage/
+
+# editor
+.idea/
+.vscode/

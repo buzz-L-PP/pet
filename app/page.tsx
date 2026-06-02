@@ -11,7 +11,8 @@ export default function Home() {
     const form = event.currentTarget;
     const data = new FormData(form);
     const name = data.get("name") || "您";
-    setFormNote(`${name}，预约信息已记录。门店会尽快与您确认时段。`);
+    const arrivalTime = String(data.get("arrivalTime") || "").replace("T", " ");
+    setFormNote(`${name}，预约信息已记录。门店会尽快与您确认 ${arrivalTime} 的到店安排。`);
     form.reset();
   }
 
@@ -175,6 +176,10 @@ export default function Home() {
                   <label>
                     手机号
                     <input name="phone" type="tel" placeholder="用于确认预约" required />
+                  </label>
+                  <label>
+                    期望到店时间
+                    <input name="arrivalTime" type="datetime-local" required />
                   </label>
                   <label>
                     宠物类型

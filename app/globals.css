@@ -469,6 +469,16 @@
       color: var(--ink);
     }
 
+    input[type="datetime-local"] {
+      color-scheme: dark;
+    }
+
+    input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+      filter: invert(1);
+      opacity: 0.72;
+      cursor: pointer;
+    }
+
     textarea {
       min-height: 92px;
       resize: vertical;
